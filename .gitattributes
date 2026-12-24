@@ -1,0 +1,10 @@
+* text=auto
+*.sldprt binary
+*.SLDPRT binary
+*.sldasm binary
+*.SLDASM binary
+*.slddrw binary
+*.SLDDRW binary
+*.stl binary
+*.webp binary
+*.pdf binary
