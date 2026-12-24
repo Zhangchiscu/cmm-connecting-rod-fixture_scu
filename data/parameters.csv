@@ -45,7 +45,7 @@ SpringID,5,mm,proposal,V4.1弹簧内径
 SpringFree,20,mm,proposal,自由长
 SpringClosed,16,mm,proposal,装件工作长（Y=61至77）
 Travel,6,mm,proposal,向外拉开行程（全开长10mm）
-SpringK,0.3,N/mm,proposal,名义刚度（d=0.5约10至11有效圈）
-SpringSolid,6.0,mm,proposal,保守压并长度估算（全开余量4mm）
+SpringK,0.5,N/mm,proposal,V4.1加固刚度（d=0.5约6.6有效圈，工作力2.0N，压并约4.3mm）
+SpringSolid,5.0,mm,proposal,保守压并长度估算（全开余量5mm）
 ProbeBall,2,mm,assumed,试算直测针球径（待上机确认）
 ProbeEWL,20,mm,assumed,试算有效工作长度（待上机确认）

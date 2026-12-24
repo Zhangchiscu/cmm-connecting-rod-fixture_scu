@@ -84,6 +84,9 @@ def review_v41(p):
         'spring solid margin (physics est)': (p['SpringClosed'] - p['Travel']) - est_solid,
         'guide block rear margin to BaseW': p['BaseW'] - guide_y2,
         '+Y key clamp screw vs large window': dist_clamp_to_large_win,
+        'Rz anti-rotation SF (pure spring, >2)': (
+            p['SpringK'] * (p['SpringFree'] - p['SpringClosed']) * 5.0
+        ) / (0.2 * (60.5 - s_x)) - 2.0,
     }
     meta = {
         'cg_nom': cg_nom,
