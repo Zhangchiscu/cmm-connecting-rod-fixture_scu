@@ -1,0 +1,8 @@
+~$*
+*.swar
+*.swj
+*.tmp
+__pycache__/
+.env
+Thumbs.db
+.DS_Store

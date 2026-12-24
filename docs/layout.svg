@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -10 113 97" width="904" height="776">
+<rect x="-6" y="-10" width="113" height="97" fill="white"/>
+<g stroke-width=".3" transform="translate(0 75) scale(1 -1)">
+<rect width="100" height="75" fill="#f3f6fa" stroke="#42536b"/>
+<circle cx="12.5" cy="12.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="12.5" cy="12.5" r="11" fill="none" stroke="#687d96" stroke-dasharray="1,1"/><circle cx="12.5" cy="37.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="12.5" cy="62.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="12.5" cy="62.5" r="11" fill="none" stroke="#687d96" stroke-dasharray="1,1"/>
+<circle cx="37.5" cy="12.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="37.5" cy="37.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="37.5" cy="62.5" r="4" fill="#c5d0de" stroke="#778aa1"/>
+<circle cx="62.5" cy="12.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="62.5" cy="37.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="62.5" cy="62.5" r="4" fill="#c5d0de" stroke="#778aa1"/>
+<circle cx="87.5" cy="12.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="87.5" cy="12.5" r="11" fill="none" stroke="#687d96" stroke-dasharray="1,1"/><circle cx="87.5" cy="37.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="87.5" cy="62.5" r="4" fill="#c5d0de" stroke="#778aa1"/><circle cx="87.5" cy="62.5" r="11" fill="none" stroke="#687d96" stroke-dasharray="1,1"/>
+<rect x="43.5" y="12.5" width="10" height="50" rx="5" fill="#f8c978" stroke="#a06414"/>
+<g stroke="#008879" fill="#c6f4eb" stroke-dasharray="1 .5"><circle cx="34" cy="37.5" r="8"/><circle cx="66" cy="37.5" r="11"/></g>
+<g stroke="#243750" fill="#7389a7"><rect x="34" y="35" width="32" height="5"/><circle cx="34" cy="37.5" r="5.25"/><circle cx="66" cy="37.5" r="8"/></g>
+<g fill="white" stroke="#243750"><circle cx="34" cy="37.5" r="3.5"/><circle cx="66" cy="37.5" r="6"/></g>
+<path d="M34 37.5V52 M66 37.5V52 M34 50H66" fill="none" stroke="#243750" stroke-dasharray="1 .5"/>
+</g>
+<g font-family="sans-serif" font-size="2.5" fill="#20364e" text-anchor="middle">
+<text x="50" y="-4" font-size="3.4">V4.0   /   XY   ·   100 × 75 mm   ·   +Y ↑</text>
+<text x="50" y="23">32 ± 0.015</text><text x="34" y="38.5">Ø7</text><text x="66" y="38.5">Ø12</text>
+<text x="48.5" y="57">KEY</text><text x="48.5" y="60">10 × 50</text>
+<text x="34" y="49" fill="#008879">Ø16</text><text x="66" y="52" fill="#008879">Ø22</text>
+<text x="50" y="81">GRID 25 × 25   /   KEY X = 48.5   /   PRELIMINARY</text>
+</g></svg>

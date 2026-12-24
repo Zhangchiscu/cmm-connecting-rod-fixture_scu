@@ -1,0 +1,1 @@
+part_id,fixture_config,group_id,run,elapsed_min,temp_C,probe,calibration,force_Y_N,force_Z_N,plate_ref_xyz_mm,small_xyz_machine_mm,large_xyz_machine_mm,datum_B_file,raw_points_file,spacing_mm,perp_method,perp_mm,roundness_max_um,cylindricity_max_um,roughness_file,notes
